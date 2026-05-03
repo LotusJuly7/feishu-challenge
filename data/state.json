@@ -1,0 +1,26 @@
+{
+  "llm_config": {
+    "base_url": "",
+    "api_key": "",
+    "model": "",
+    "max_tokens": 8192
+  },
+  "steps": {
+    "requirements": [],
+    "solution": [],
+    "architecture": [],
+    "coding": [],
+    "review": [],
+    "delivery": []
+  },
+  "selected": {
+    "requirements": null,
+    "solution": null,
+    "architecture": null,
+    "coding": null,
+    "review": null,
+    "delivery": null
+  },
+  "llm_logs": [],
+  "delivery_code_paths": []
+}
